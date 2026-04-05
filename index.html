@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Нажимна кнопка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Мій проєкт</h1>
+
+    <button onclick="showMessage()">Натисни мене</button>
+
+    <p id="text"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("text").innerText = "Ти натиснув кнопку 😎";
+        }
+    </script>
+
+</body>
+</html>
